@@ -42,7 +42,7 @@ I build backend services and APIs, mostly in **Java and Spring**. I came from th
 
 **Infra & tools**
 
-<img src="https://skillicons.dev/icons?i=linux,ubuntu,vercel,git,github,gitlab,postman,vscode,phpstorm&theme=dark" alt="Infra and tools" />
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,vercel,git,github,gitlab,postman,idea,vscode,phpstorm&theme=dark" alt="Infra and tools" />
 
 <br>
 
